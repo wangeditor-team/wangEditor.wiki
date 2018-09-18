@@ -1,1 +1,1 @@
-https://github.com/miws/wangEditorExt
+[全屏编辑插件,查看源码插件](https://github.com/miws/wangEditorExt)
